@@ -1,7 +1,5 @@
 # Customer Support Chatbot
 
-Author: Shriyansh
-
 A chatbot that answers customer support questions (orders, refunds, shipping, payments, account problems) using NLP intent classification, with a small Flask web interface.
 
 ## Technologies
